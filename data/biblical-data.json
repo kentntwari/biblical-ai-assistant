@@ -1,0 +1,107 @@
+[
+  {
+    "id": "jn-3-16",
+    "type": "verse",
+    "text": "For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life.",
+    "reference": "John 3:16",
+    "era": "1st Century",
+    "source": "Gospel of John"
+  },
+  {
+    "id": "rom-3-24",
+    "type": "verse",
+    "text": "and all are justified freely by his grace through the redemption that came by Christ Jesus.",
+    "reference": "Romans 3:24",
+    "era": "1st Century",
+    "source": "Paul's Letter to the Romans"
+  },
+  {
+    "id": "eph-2-8-9",
+    "type": "verse",
+    "text": "For it is by grace you have been saved, through faith—and this is not from yourselves, it is the gift of God—not by works, so that no one can boast.",
+    "reference": "Ephesians 2:8-9",
+    "era": "1st Century",
+    "source": "Paul's Letter to the Ephesians"
+  },
+  {
+    "id": "rom-6-9",
+    "type": "verse",
+    "text": "For we know that Christ, being raised from the dead, dies no more. Death no longer has dominion over Him.",
+    "reference": "Romans 6:9",
+    "era": "1st Century",
+    "source": "Paul's Letter to the Romans"
+  },
+  {
+    "id": "1-cor-15-55-57",
+    "type": "verse",
+    "text": "O death, where is your victory? O death, where is your sting? But thanks be to God, who gives us the victory through our Lord Jesus Christ.",
+    "reference": "1 Corinthians 15:55-57",
+    "era": "1st Century",
+    "source": "Paul's Letter to the Corinthians"
+  },
+  {
+    "id": "cal-grace-001",
+    "type": "theology",
+    "text": "Grace is the free and unmerited favor of God. It stands in contrast to works-based righteousness and is the foundation of salvation through Christ. The Reformation emphasis was that salvation is by grace alone (sola gratia), not earned through human effort or merit.",
+    "reference": "Romans 3:24, Ephesians 2:8-9",
+    "era": "Reformation (16th Century)",
+    "source": "Calvin's Institutes of Christian Religion",
+    "author": "John Calvin"
+  },
+  {
+    "id": "aug-grace-001",
+    "type": "theology",
+    "text": "Augustine taught that grace is not merely divine assistance for human will, but an irresistible work of God that transforms the soul. His doctrine influenced medieval and Reformation theology profoundly, establishing grace as central to Christian salvation.",
+    "era": "Early Church (4th-5th Century)",
+    "source": "Augustine's Writings on Grace and Free Will",
+    "author": "Augustine of Hippo"
+  },
+  {
+    "id": "thomas-atonement",
+    "type": "theology",
+    "text": "Thomas Aquinas understood Christ's sacrifice as a satisfaction for human sin, where Christ's suffering and death are adequate compensation for human transgression. This satisfaction theory influenced medieval Catholic theology for centuries.",
+    "reference": "1 Peter 2:24, Isaiah 53:5-6",
+    "era": "Medieval (13th Century)",
+    "source": "Summa Theologiae",
+    "author": "Thomas Aquinas"
+  },
+  {
+    "id": "luther-justification",
+    "type": "theology",
+    "text": "Martin Luther emphasized justification by faith alone (sola fide), arguing that righteousness comes through faith in Christ, not through works of the law or ecclesiastical authority. This became a cornerstone of Protestant theology.",
+    "reference": "Romans 1:17, Habakkuk 2:4",
+    "era": "Reformation (16th Century)",
+    "source": "Luther's Commentary on Romans",
+    "author": "Martin Luther"
+  },
+  {
+    "id": "study-atonement-001",
+    "type": "study",
+    "text": "The doctrine of atonement developed throughout Christian history with multiple complementary theories: (1) Penal Substitution - Christ bearing God's wrath for humanity; (2) Christus Victor - Christ defeating Satan and death; (3) Moral Influence - Christ's sacrifice as the ultimate moral example; (4) Ransom Theory - Christ ransoming humanity from Satan's power. These theories are not mutually exclusive but represent different aspects of redemption.",
+    "era": "Historical Theology",
+    "source": "Overview of Christian Atonement Theology"
+  },
+  {
+    "id": "study-incarnation",
+    "type": "study",
+    "text": "The Incarnation - God becoming human in Jesus Christ - is the central event of Christian theology. Early church councils (Nicaea 325 AD, Chalcedon 451 AD) defined Jesus as fully divine and fully human, establishing the two-nature doctrine. This resolved crucial theological questions about how God could become human while remaining God.",
+    "reference": "John 1:14, Philippians 2:5-8",
+    "era": "Early Church",
+    "source": "Early Church Councils and Patristic Theology"
+  },
+  {
+    "id": "study-trinity",
+    "type": "study",
+    "text": "The Trinity - the doctrine that God exists as three persons (Father, Son, Holy Spirit) in one essence - emerged gradually from New Testament revelation and was formally articulated in the early councils. Though the word 'Trinity' is not biblical, the concept synthesizes multiple scriptural teachings about God's nature and activity.",
+    "reference": "Matthew 28:19, 2 Corinthians 13:14, 1 Peter 1:2",
+    "era": "Early Church and Medieval",
+    "source": "Christian Doctrinal Development"
+  },
+  {
+    "id": "modern-hermeneutics",
+    "type": "study",
+    "text": "Modern biblical hermeneutics recognizes that interpreting scripture requires understanding its historical, cultural, and linguistic context. Methods include historical-critical analysis, literary approaches, and theological interpretation. Contemporary evangelical and Catholic scholarship often integrates these approaches while maintaining commitment to biblical authority.",
+    "era": "Modern (19th-21st Century)",
+    "source": "Modern Biblical Interpretation Methods"
+  }
+]
